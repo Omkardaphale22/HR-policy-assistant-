@@ -1,5 +1,5 @@
 # AZ4C Campus Assignment, Level 4: HR policy assistant
-
+By Omkar Daphale
 An assistant that answers employee questions **only from the handbook**, names the **section** it used (e.g. `4.2 Earned
 leave`), and says **"Please ask HR"** when the handbook does not cover the question.
 
