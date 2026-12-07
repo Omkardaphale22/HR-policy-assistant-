@@ -59,6 +59,7 @@ status) all rows are shown; (3) old policies: easiest fix was to never index App
 (e.g. "Wi-Fi password"); two-topic questions are answered by simple rules. **With more time:** a small re-ranker for the top
 3 sections and a learned "is it covered?" score.
 
-**How I used AI (honest note):** I used Claude (Anthropic) as my main coding assistant: to read the brief and starter, to discuss the
-design, and to draft the code and tests, which I then ran, read and tuned. Everything in this repo, including
-`RESEARCH.md`, I can explain line by line. <!-- Omkar: edit this paragraph so it is true for YOU, then name any other tools you used. -->
+**How I used AI (honest note):****How I used AI (honest note):** I used Claude (Anthropic) as my main AI coding tool. I used it to understand the brief
+and the starter code, to discuss the design (section-based chunking, BM25 instead of embeddings, the "ask HR" rule),
+and to draft the code, tests and the Streamlit UI. I then generated my own handbook, ran every test, read the code
+module by module, and changed things where needed. I did not use any other AI tool. I can explain each file in the video.
