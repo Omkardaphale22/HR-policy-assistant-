@@ -14,7 +14,7 @@ answer("Does the company pay for my gym?")
 ## How to run
 
 ```bash
-python data/generate.py --me <the email your invitation was sent to>   # makes data/handbook.md and data/sample_qa.json
+python data/generate.py --me omkardaphale2212@gmail.com   # makes data/handbook.md and data/sample_qa.json
 pip install -r requirements.txt                                        # only pytest; the assistant uses the standard library
 python -m pytest                       # sample tests + my own tests (6 other handbooks are generated automatically)
 python -m assistant "How many casual leaves do I get?"                  # try one question (no argument = interactive)
